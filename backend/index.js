@@ -22,8 +22,8 @@ const DASHBOARD_URL = process.env.DASHBOARD_URL || "http://localhost:3001";
 
 app.use(cors({
   origin: [
-    "http://localhost:3000",
-    "http://localhost:3001"
+    FRONTEND_URL,
+    DASHBOARD_URL
   ],
   credentials: true
 }));
